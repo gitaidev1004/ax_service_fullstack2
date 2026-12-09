@@ -1,0 +1,19 @@
+# 가상 환경
+.venv/
+
+# 환경 설정
+.env
+.env.test
+
+# 파이썬
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# 기록
+*.log
+
+# 에디터
+.vscode/
+.idea/
